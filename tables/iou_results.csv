@@ -1,0 +1,6 @@
+Environment,NumImages,MeanIoU
+Day,25,0.867663
+Evening,25,0.847477
+Night,25,0.864186
+Rain,25,0.816403
+Overall,100,0.848932

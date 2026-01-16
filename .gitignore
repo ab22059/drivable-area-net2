@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pth
+weights/
+outputs/
+logs/
+.env
+.ipynb_checkpoints/
+dataset/
+
